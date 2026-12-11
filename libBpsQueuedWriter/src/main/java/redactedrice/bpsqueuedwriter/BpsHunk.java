@@ -5,7 +5,7 @@ package redactedrice.bpsqueuedwriter;
 import java.io.ByteArrayOutputStream;
 import java.io.IOException;
 
-import redactedrice.gbcframework.utils.ByteUtils;
+import redactedrice.gbc.framework.utils.ByteUtils;
 
 public abstract class BpsHunk implements Comparable<BpsHunk>, Cloneable {
     public static final String DEFAULT_NAME = "UNNAMED_HUNK";

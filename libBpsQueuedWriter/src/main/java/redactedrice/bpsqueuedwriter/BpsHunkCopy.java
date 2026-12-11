@@ -5,7 +5,7 @@ import java.io.ByteArrayOutputStream;
 import java.io.IOException;
 import java.util.EnumMap;
 
-import redactedrice.gbcframework.utils.ByteUtils;
+import redactedrice.gbc.framework.utils.ByteUtils;
 
 public class BpsHunkCopy extends BpsHunk {
     public static final String DEFAULT_NAME = "UNNAMED_COPY_HUNK";

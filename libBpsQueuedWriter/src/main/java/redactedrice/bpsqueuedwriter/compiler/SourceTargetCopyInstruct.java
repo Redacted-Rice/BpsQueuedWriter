@@ -7,11 +7,11 @@ import java.util.Map;
 
 import redactedrice.bpsqueuedwriter.BpsHunkCopyType;
 import redactedrice.bpsqueuedwriter.BpsWriter;
-import redactedrice.compiler.instructions.FixedLengthInstruction;
-import redactedrice.gbcframework.QueuedWriter;
-import redactedrice.gbcframework.addressing.AssignedAddresses;
-import redactedrice.gbcframework.addressing.BankAddress;
-import redactedrice.gbcframework.utils.RomUtils;
+import redactedrice.gbc.gbz80compiler.instructions.FixedLengthInstruction;
+import redactedrice.gbc.framework.QueuedWriter;
+import redactedrice.gbc.framework.addressing.AssignedAddresses;
+import redactedrice.gbc.framework.addressing.BankAddress;
+import redactedrice.gbc.framework.utils.RomUtils;
 
 public class SourceTargetCopyInstruct extends FixedLengthInstruction {
     private int copyFromStartIndex;

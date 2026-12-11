@@ -1,12 +1,12 @@
 package redactedrice.bpsqueuedwriter.compiler;
 
 
-import redactedrice.compiler.instructions.Instruction;
-import redactedrice.compiler.InstructionSetParser;
+import redactedrice.gbc.gbz80compiler.instructions.Instruction;
+import redactedrice.gbc.gbz80compiler.InstructionSetParser;
 
 import java.util.List;
 
-import redactedrice.compiler.CompilerUtils;
+import redactedrice.gbc.gbz80compiler.CompilerUtils;
 
 public class BpsInstructionSetParser implements InstructionSetParser {
     @Override

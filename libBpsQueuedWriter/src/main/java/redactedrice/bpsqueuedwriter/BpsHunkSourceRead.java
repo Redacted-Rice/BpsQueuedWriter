@@ -4,7 +4,7 @@ package redactedrice.bpsqueuedwriter;
 import java.io.ByteArrayOutputStream;
 import java.io.IOException;
 
-import redactedrice.gbcframework.utils.ByteUtils;
+import redactedrice.gbc.framework.utils.ByteUtils;
 
 public class BpsHunkSourceRead extends BpsHunk {
     public static final String DEFAULT_NAME = "UNNAMED_SOURCE_READ_HUNK";
