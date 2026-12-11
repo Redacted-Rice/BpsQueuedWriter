@@ -6,7 +6,7 @@ import java.io.IOException;
 import java.util.LinkedList;
 import java.util.List;
 
-import redactedrice.gbcframework.utils.ByteUtils;
+import redactedrice.gbc.framework.utils.ByteUtils;
 
 public class BpsHunkSelfRead extends BpsHunk {
     public static final String DEFAULT_NAME = "UNNAMED_SELF_READ_HUNK";

@@ -14,9 +14,9 @@ import java.util.Map.Entry;
 import java.util.TreeMap;
 import java.util.TreeSet;
 
-import redactedrice.gbcframework.QueuedWriter;
-import redactedrice.gbcframework.addressing.AddressRange;
-import redactedrice.gbcframework.utils.ByteUtils;
+import redactedrice.gbc.framework.QueuedWriter;
+import redactedrice.gbc.framework.addressing.AddressRange;
+import redactedrice.gbc.framework.utils.ByteUtils;
 
 public class BpsWriter implements QueuedWriter {
     // The target address and the hunk that starts at the target address
