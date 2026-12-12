@@ -1,6 +1,5 @@
 package redactedrice.bpsqueuedwriter;
 
-
 import java.io.ByteArrayOutputStream;
 import java.io.File;
 import java.io.FileNotFoundException;
@@ -232,8 +231,8 @@ public class BpsWriter implements QueuedWriter {
 
     private void checkForPrevHunkOverwrite(BpsHunk hunk) {
         BpsHunk prevHunk = hunks.lower(hunk);
-        if (prevHunk != null && prevHunk.getDestinationIndex() + prevHunk.getLength() - 1 >= hunk
-                .getDestinationIndex()) {
+        if (prevHunk != null
+                && prevHunk.getDestinationIndex() + prevHunk.getLength() - 1 >= hunk.getDestinationIndex()) {
             throw new IllegalArgumentException(
                     "Overwrite of the previous hunk \"" + prevHunk.getName() + "\"(starting at "
                             + prevHunk.getDestinationIndex() + " and ending at "
@@ -245,8 +244,7 @@ public class BpsWriter implements QueuedWriter {
 
     private void checkForNextHunkOverwrite(BpsHunk hunk) {
         BpsHunk nextHunk = hunks.higher(hunk);
-        if (nextHunk != null && hunk.getDestinationIndex() + hunk.getLength() - 1 >= nextHunk
-                .getDestinationIndex()) {
+        if (nextHunk != null && hunk.getDestinationIndex() + hunk.getLength() - 1 >= nextHunk.getDestinationIndex()) {
             throw new IllegalArgumentException("Overwrite of the next hunk \"" + nextHunk.getName()
                     + "\"(starting at " + nextHunk.getDestinationIndex()
                     + ") was detected while checking hunk \"" + hunk.getName() + "\" starting at "
@@ -365,8 +363,8 @@ public class BpsWriter implements QueuedWriter {
         Iterator<BpsHunk> itr = hunks.iterator();
         while (itr.hasNext()) {
             BpsHunk hunk = itr.next();
-            if (hunk.getType() == BpsHunkType.SOURCE_COPY && ((BpsHunkCopy) hunk)
-                    .getCopyFromIndex() == ((BpsHunkCopy) hunk).getDestinationIndex()) {
+            if (hunk.getType() == BpsHunkType.SOURCE_COPY
+                    && ((BpsHunkCopy) hunk).getCopyFromIndex() == ((BpsHunkCopy) hunk).getDestinationIndex()) {
                 newHunks.add(new BpsHunkSourceRead(hunk.getName() + "_AsSourceCopy",
                         ((BpsHunkCopy) hunk).getCopyFromIndex(), hunk.getLength()));
                 itr.remove();
