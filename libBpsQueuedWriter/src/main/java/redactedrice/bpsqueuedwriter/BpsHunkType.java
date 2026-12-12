@@ -1,10 +1,12 @@
 package redactedrice.bpsqueuedwriter;
 
-
 import redactedrice.gbc.framework.utils.ByteUtils;
 
 public enum BpsHunkType {
-    SOURCE_READ(0), SELF_READ(1), SOURCE_COPY(2), TARGET_COPY(3);
+    SOURCE_READ(0),
+    SELF_READ(1),
+    SOURCE_COPY(2),
+    TARGET_COPY(3);
 
     private byte value;
 

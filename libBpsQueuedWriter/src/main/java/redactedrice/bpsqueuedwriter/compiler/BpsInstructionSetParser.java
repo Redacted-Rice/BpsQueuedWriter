@@ -1,12 +1,10 @@
 package redactedrice.bpsqueuedwriter.compiler;
 
-
-import redactedrice.gbc.gbz80compiler.instructions.Instruction;
-import redactedrice.gbc.gbz80compiler.InstructionSetParser;
-
 import java.util.List;
 
 import redactedrice.gbc.gbz80compiler.CompilerUtils;
+import redactedrice.gbc.gbz80compiler.InstructionSetParser;
+import redactedrice.gbc.gbz80compiler.instructions.Instruction;
 
 public class BpsInstructionSetParser implements InstructionSetParser {
     @Override
@@ -18,12 +16,12 @@ public class BpsInstructionSetParser implements InstructionSetParser {
     public Instruction parseInstruction(String instruction, String args, String rootSegment) {
         String[] splitArgs = CompilerUtils.splitArgs(args);
         switch (instruction) {
-        case "bps_sc":
-        case "bps_tc":
-            return SourceTargetCopyInstruct.create(instruction, splitArgs);
+            case "bps_sc" :
+            case "bps_tc" :
+                return SourceTargetCopyInstruct.create(instruction, splitArgs);
 
-        default:
-            throw new UnsupportedOperationException("Unrecognized instruction: " + instruction);
+            default :
+                throw new UnsupportedOperationException("Unrecognized instruction: " + instruction);
         }
     }
 }

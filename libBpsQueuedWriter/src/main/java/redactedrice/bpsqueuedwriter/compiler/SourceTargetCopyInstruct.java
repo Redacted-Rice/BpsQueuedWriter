@@ -1,17 +1,16 @@
 package redactedrice.bpsqueuedwriter.compiler;
 
-
 import java.io.IOException;
 import java.util.Arrays;
 import java.util.Map;
 
 import redactedrice.bpsqueuedwriter.BpsHunkCopyType;
 import redactedrice.bpsqueuedwriter.BpsWriter;
-import redactedrice.gbc.gbz80compiler.instructions.FixedLengthInstruction;
 import redactedrice.gbc.framework.QueuedWriter;
 import redactedrice.gbc.framework.addressing.AssignedAddresses;
 import redactedrice.gbc.framework.addressing.BankAddress;
 import redactedrice.gbc.framework.utils.RomUtils;
+import redactedrice.gbc.gbz80compiler.instructions.FixedLengthInstruction;
 
 public class SourceTargetCopyInstruct extends FixedLengthInstruction {
     private int copyFromStartIndex;

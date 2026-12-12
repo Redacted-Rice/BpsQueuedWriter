@@ -1,7 +1,8 @@
 package redactedrice.bpsqueuedwriter;
 
 public enum BpsHunkCopyType {
-    SOURCE_COPY(BpsHunkType.SOURCE_COPY), TARGET_COPY(BpsHunkType.TARGET_COPY);
+    SOURCE_COPY(BpsHunkType.SOURCE_COPY),
+    TARGET_COPY(BpsHunkType.TARGET_COPY);
 
     private BpsHunkType type;
 

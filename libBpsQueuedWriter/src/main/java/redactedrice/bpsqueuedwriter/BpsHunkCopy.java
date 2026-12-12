@@ -1,6 +1,5 @@
 package redactedrice.bpsqueuedwriter;
 
-
 import java.io.ByteArrayOutputStream;
 import java.io.IOException;
 import java.util.EnumMap;
@@ -48,15 +47,15 @@ public class BpsHunkCopy extends BpsHunk {
     @Override
     public void apply(byte[] targetBytes, byte[] originalBytes) {
         switch (getType()) {
-            case SOURCE_COPY:
+            case SOURCE_COPY :
                 ByteUtils.copyBytes(targetBytes, getDestinationIndex(), originalBytes,
                         copyFromIndex, getLength());
                 break;
-            case TARGET_COPY:
+            case TARGET_COPY :
                 ByteUtils.copyBytes(targetBytes, getDestinationIndex(), targetBytes, copyFromIndex,
                         getLength());
                 break;
-            default:
+            default :
                 throw new IllegalArgumentException(
                         "Internal error: Invalid type for copy BPS Hunk was found:" + getType());
         }
