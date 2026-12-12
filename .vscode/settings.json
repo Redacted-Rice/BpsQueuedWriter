@@ -1,0 +1,15 @@
+{
+    "editor.formatOnSave": true,
+    "editor.formatOnSaveMode": "file",
+    "editor.rulers": [120],
+    "editor.tabSize": 4,
+    "java.format.enabled": true,
+    "java.format.settings.url": "gradle/eclipse-formatter.xml",
+    "java.format.settings.profile": "PtcgRandomizer",
+    "java.import.gradle.enabled": true,
+    "[java]": {
+        "editor.defaultFormatter": "redhat.java",
+        "editor.formatOnSave": true,
+        "editor.tabSize": 4
+    }
+}

@@ -1,8 +1,7 @@
-plugins {
-    `java-library`
-}
+plugins { `java-library` }
 
 group = "redactedrice"
+
 version = "0.8.0"
 
 repositories {
@@ -21,11 +20,7 @@ dependencies {
 }
 
 // Apply a specific Java toolchain to ease working on different environments.
-java {
-    toolchain {
-        languageVersion = JavaLanguageVersion.of(20)
-    }
-}
+java { toolchain { languageVersion = JavaLanguageVersion.of(20) } }
 
 tasks.named<Test>("test") {
     // Use JUnit Platform for unit tests.
