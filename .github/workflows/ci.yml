@@ -1,0 +1,27 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  format:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+
+      - name: Set up JDK 20
+        uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '20'
+          cache: gradle
+
+      - name: Gradle formatCheck
+        run: bash .github/scripts/gradle-with-maven-retry.sh formatCheck

@@ -11,6 +11,12 @@ plugins {
 }
 
 rootProject.name = "BpsQueuedWriter"
+
 include("libBpsQueuedWriter")
-includeBuild("../Gbz80Compiler")
-includeBuild("../GbcFramework")
+
+for (name in listOf("Gbz80Compiler", "GbcFramework")) {
+    val dir = settingsDir.parentFile.resolve(name)
+    if (dir.isDirectory) {
+        includeBuild(dir)
+    }
+}
