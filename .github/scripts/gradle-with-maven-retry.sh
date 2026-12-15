@@ -1,9 +1,9 @@
 #!/usr/bin/env bash
-# Run Gradle from the PtcgRandomizer repo root. Retries only on Maven Central 429 / rate limits.
+# Run Gradle from the repository root. Retries only on Maven Central 429 / rate limits.
 set -euo pipefail
 
-MAX_ATTEMPTS="${GRADLE_MAVEN_RETRY_MAX:-3}"
-WAIT_SECONDS="${GRADLE_MAVEN_RETRY_WAIT_SECONDS:-45}"
+MAX_ATTEMPTS="${GRADLE_MAVEN_RETRY_MAX:-2}"
+WAIT_SECONDS="${GRADLE_MAVEN_RETRY_WAIT_SECONDS:-90}"
 
 is_maven_rate_limit_log() {
   local log_file="$1"
